@@ -5,6 +5,7 @@ SQL analysis of ~100K orders from the Olist Brazilian e-commerce dataset
 of delivery delays on customer satisfaction.
 
 **Dataset:** [Olist Brazilian E-Commerce (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+![Database schema](schema.png)
 **Tool:** MySQL 8 / MySQL Workbench
 
 ## Database
